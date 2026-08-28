@@ -1,0 +1,3 @@
+rule,sigma2<sigma1_violations,fraction
+correct,0,0.0
+naive,20000,1.0

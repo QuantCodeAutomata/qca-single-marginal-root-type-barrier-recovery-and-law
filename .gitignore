@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+.env
+.venv
+env/
+venv/
+.DS_Store
+*.log
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+*.ipynb
+mlruns/
+# Raw data downloads (never commit live API data)
+data/raw/
+data/*.parquet
+data/*.csv
+# But do commit results/
+!results/
